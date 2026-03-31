@@ -81,5 +81,18 @@ return [
         'message' => \Coderflex\LaravelTicket\Models\Message::class,
         'category' => \Coderflex\LaravelTicket\Models\Category::class,
         'label' => \Coderflex\LaravelTicket\Models\Label::class,
-    ]
+    ],
+
+    /*
+    |--------------------------------------------------------------------------
+    | API Configuration
+    |--------------------------------------------------------------------------
+    |
+    | Configure the static bearer token used to authenticate API requests.
+    | Set the TICKET_API_TOKEN environment variable in your .env file.
+    |
+    */
+    'api' => [
+        'token' => env('TICKET_API_TOKEN'),
+    ],
 ];

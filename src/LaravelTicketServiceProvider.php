@@ -17,6 +17,7 @@ class LaravelTicketServiceProvider extends PackageServiceProvider
         $package
             ->name('laravel-ticket')
             ->hasConfigFile('laravel_ticket')
+            ->hasRoute('api')
             ->hasMigrations(
                 'create_tickets_table',
                 'create_messages_table',
